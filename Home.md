@@ -1,4 +1,4 @@
-Bienvenu dans ce court Wiki du projet de 2015: DomoPiJS
+## Bienvenu dans ce court Wiki du projet de 2015: DomoPiJS
 
 Ce projet a été mené en 3 mois environ dans le cadre du stage MCT (Module Complémentaire Technique) dans le Centre Professionnel du Nord Vaudois.
 
