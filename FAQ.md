@@ -2,8 +2,8 @@
 
 ## R:
 Plusieurs solution sont possibles:  
-1.  La led Rouge d'allumage n'est pas allumée ==> Problème d'alimentation générale?  
-2.  La led Jaune à côté n'est pas allumée ==> Problème avec le programme principale et l'initialisation de l'Arduino  
+1. La led Rouge d'allumage n'est pas allumée ==> Problème d'alimentation générale?  
+2. La led Jaune à côté n'est pas allumée ==> Problème avec le programme principale et l'initialisation de l'Arduino  
 
 Au démarrage, si le programme s'initialise correctement, la led jaune doit s'allumer.
 Sinon:
@@ -11,7 +11,7 @@ Sinon:
 * Le RPi n'a pas lancé le programme ==> Lancer le programme dans */DomoPiJS/ avec node app.js
 * Le RPi à lancé le programme, mais la carte ne réponds pas ==> Contrôler dans le fichier app.js si la variable "Port" est configurée correctement (COM# sous windows, /dev/ttyUSB# or /dev/ttyACM# sous linux)
 
-3.  Il y a de la fumée ==> Extincteur, la maquette brûle, car il y a eut un faux branchement quelque part... 
+3. Il y a de la fumée ==> Extincteur, la maquette brûle, car il y a eut un faux branchement quelque part... 
 ==> Contrôler le circuit électrique de la maison au moyen des schémas disponibles.
 
 
