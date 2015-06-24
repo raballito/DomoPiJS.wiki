@@ -1,9 +1,9 @@
 ## Q: J'ai allumé la maquette, mais rien ne fonctionne...
 
 ## R:
-Plusieurs solution sont possibles:
-1.  La led Rouge d'allumage n'est pas allumée ==> Problème d'alimentation générale?
-2.  La led Jaune à côté n'est pas allumée ==> Problème avec le programme principale et l'initialisation de l'Arduino
+Plusieurs solution sont possibles:  
+1.  La led Rouge d'allumage n'est pas allumée ==> Problème d'alimentation générale?  
+2.  La led Jaune à côté n'est pas allumée ==> Problème avec le programme principale et l'initialisation de l'Arduino  
 
 Au démarrage, si le programme s'initialise correctement, la led jaune doit s'allumer.
 Sinon:
