@@ -10,7 +10,6 @@ Sinon:
 * Problème de communication entre le RPi et l'Arduino
 * Le RPi n'a pas lancé le programme ==> Lancer le programme dans */DomoPiJS/ avec node app.js
 * Le RPi à lancé le programme, mais la carte ne réponds pas ==> Contrôler dans le fichier app.js si la variable "Port" est configurée correctement (COM# sous windows, /dev/ttyUSB# or /dev/ttyACM# sous linux)
-
 3. Il y a de la fumée ==> Extincteur, la maquette brûle, car il y a eut un faux branchement quelque part... 
 ==> Contrôler le circuit électrique de la maison au moyen des schémas disponibles.
 
