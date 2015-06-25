@@ -27,3 +27,21 @@ Il y a plusieurs endroits ou il faux ajouter les équipements:
 *style.css ==> ajouter la couleur de l'icône de la même manière que je l'ai fait, tout en étant cohérent avec le nom de l'équipement
 
 
+## Q: La base de donnée MongoDB ne veut pas se lancer (i.e au démarrage du service: [FAIL] Starting database: mongodb failed!)
+
+## R: 
+La base de donnée est peut-être corrompue. Contrôler le log situé dans /var/lib/mongodb.log.
+
+Essayer les commandes suivantes:
+* sudo service mongod stop
+
+Vérification si le service est lancé:
+* ps wuax | grep mongo
+
+S'il est toujours en fonction: 
+* killall -15 mongod
+
+Puis: 
+* sudo rm /var/lib/mongodb/mongod.lock
+* sudo mongod –repair –dbpath /var/lib/mongodb
+* sudo service mongod start
